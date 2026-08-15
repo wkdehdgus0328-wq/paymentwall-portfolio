@@ -1,0 +1,10 @@
+# Ignore everything by default
+*
+
+# Allow specific files/directories
+!index.html
+!밀리의서재 이력서.html
+!assets/
+!assets/**
+!.nojekyll
+!.gitignore
